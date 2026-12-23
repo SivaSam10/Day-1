@@ -1,5 +1,4 @@
 # Day-1
 day1 data structures and algorithm
-class Solution(object):
-    def getConcatenation(self, nums):
-        return nums*2
+1 Concentation of Array
+2 Running Sum of 1d array
