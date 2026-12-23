@@ -1,2 +1,2 @@
 # Day-1
-day1 od data structures and algorithm
+day1 data structures and algorithm
